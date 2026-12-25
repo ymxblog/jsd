@@ -30,8 +30,8 @@ export const CONFIG = {
     NPM_PACKAGES: {
         // 黑名单模式时使用 (只允许非黑名单包)
         blacklist: [
-            'red-unica/libreria-funciones-genericas',
-            'red-unica/libreria-cifrado'
+            '@red-unica/libreria-funciones-genericas',
+            '@red-unica/libreria-cifrado'
         ],
         // 白名单模式时使用 (只允许这些包)
         whitelist: [
